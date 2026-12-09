@@ -16,7 +16,7 @@ MonoBehaviour:
   CompletionKeys: []
   waitTime: 0
   npcType: 0
-  NPCName: 
+  NPCName: General Manager
   NPCImage: {fileID: 21300000, guid: efe6c3695fa917e49916e7c33e81d07c, type: 3}
   groceryList: []
   legislatureStack: []
@@ -25,6 +25,6 @@ MonoBehaviour:
   OnComplete:
     m_PersistentCalls:
       m_Calls: []
-  NPCFirstNodeName: 
+  NPCFirstNodeName: Phone_Promotion
   timeTillAngry: 10000
   angryDamagePerSecond: 0
