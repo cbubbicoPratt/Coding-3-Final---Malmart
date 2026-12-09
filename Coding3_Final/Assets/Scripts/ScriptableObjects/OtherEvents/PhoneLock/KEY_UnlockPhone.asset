@@ -15,7 +15,7 @@ MonoBehaviour:
   eventType: 2
   CompletionKeys: []
   waitTime: 0
-  npcType: 2
+  npcType: 0
   NPCName: 
   NPCImage: {fileID: 0}
   groceryList: []
