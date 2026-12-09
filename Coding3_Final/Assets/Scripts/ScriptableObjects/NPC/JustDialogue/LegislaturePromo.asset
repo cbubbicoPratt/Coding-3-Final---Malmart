@@ -16,7 +16,7 @@ MonoBehaviour:
   CompletionKeys: []
   waitTime: 0
   npcType: 0
-  NPCName: 
+  NPCName: Big Boss
   NPCImage: {fileID: 0}
   groceryList: []
   legislatureStack: []
@@ -25,6 +25,6 @@ MonoBehaviour:
   OnComplete:
     m_PersistentCalls:
       m_Calls: []
-  NPCFirstNodeName: 
-  timeTillAngry: 0
+  NPCFirstNodeName: Legislature_Promotion
+  timeTillAngry: 1e+11
   angryDamagePerSecond: 0
