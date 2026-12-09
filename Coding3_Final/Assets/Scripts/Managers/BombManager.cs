@@ -28,11 +28,12 @@ public class BombManager : MonoBehaviour
     public int targetPresses;
     private int pressCount;
 
-    
+    private bool clickable;
 
     public void NewNPC(InGameEvent newNPC)
     {
         ResetMinigame();
+        clickable = true;
         references.pressCountText.text = targetPresses.ToString();
         references.angerManager.NewNPC(newNPC);
         targetPresses = newNPC.BombPressCount;
@@ -58,6 +59,7 @@ public class BombManager : MonoBehaviour
     public void CompleteNPC()
     {
         Debug.Log("Won NPC!");
+        clickable = false;
         references.pressCountText.text = "";
         events.OnCompletion?.Invoke();
         ResetMinigame();

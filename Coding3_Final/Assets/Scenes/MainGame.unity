@@ -2106,9 +2106,9 @@ MonoBehaviour:
     - {fileID: 11400000, guid: b95645458614bd24cb357f96015897ca, type: 2}
     - {fileID: 11400000, guid: b203d03a76d4f4947a2a806d2a42eb6b, type: 2}
     - {fileID: 11400000, guid: c0c0b635cf949c84da93bb757bf4ba21, type: 2}
-    - {fileID: 11400000, guid: 595bce613e6dc6e4eb403bffce1b4beb, type: 2}
     - {fileID: 11400000, guid: 8288759987f784344b7427346a1a75e9, type: 2}
     - {fileID: 11400000, guid: d22b56f6a5a79ee44a2b6bb93956301f, type: 2}
+    - {fileID: 11400000, guid: 595bce613e6dc6e4eb403bffce1b4beb, type: 2}
     groceryManager: {fileID: 409552583}
     eventIndex: 0
     completed: 0
@@ -2150,7 +2150,6 @@ MonoBehaviour:
     - {fileID: 11400000, guid: e799c7d31ba245f4e8547684a2850b0f, type: 2}
     - {fileID: 11400000, guid: e6a8e6a070b7203428b9ea7a96e70283, type: 2}
     - {fileID: 11400000, guid: 1abe119d55e75a34faeca9819c25fa6b, type: 2}
-    - {fileID: 11400000, guid: 1abe119d55e75a34faeca9819c25fa6b, type: 2}
     - {fileID: 11400000, guid: 6170ea2892f7b1643be688a3809282db, type: 2}
     - {fileID: 11400000, guid: 370aa880fcd996f47805bfcbfaaeb0ee, type: 2}
     legislatureManager: {fileID: 14643282}
@@ -2160,7 +2159,9 @@ MonoBehaviour:
     BombTimeline:
     - {fileID: 11400000, guid: 4e792b47dcbe8f84cb863270a91e7185, type: 2}
     - {fileID: 11400000, guid: 4c9507971d5d76b45a0ebb0d0effad5a, type: 2}
-    - {fileID: 11400000, guid: 4d751677ec8811b44aaa4bbe5430dc41, type: 2}
+    - {fileID: 11400000, guid: e83676687c7ceaa41b3180b94bb11f29, type: 2}
+    - {fileID: 11400000, guid: 5a8371f8f9dca944bbf5fada1777502d, type: 2}
+    - {fileID: 11400000, guid: e83676687c7ceaa41b3180b94bb11f29, type: 2}
     bombManager: {fileID: 127664179}
     eventIndex: 0
     completed: 0
@@ -5699,7 +5700,7 @@ MonoBehaviour:
   m_enableAutoSizing: 1
   m_fontSizeMin: 18
   m_fontSizeMax: 20
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
