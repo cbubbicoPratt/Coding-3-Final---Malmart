@@ -17,7 +17,7 @@ MonoBehaviour:
   waitTime: 0
   npcType: 0
   NPCName: Germina
-  NPCImage: {fileID: 0}
+  NPCImage: {fileID: 21300000, guid: 19b696a9fb1e0694bbf7da8ebb077e62, type: 3}
   groceryList:
   - groceryType: {fileID: 11400000, guid: 49f18925d7fec194fa7b0355af45d078, type: 2}
     amount: 1

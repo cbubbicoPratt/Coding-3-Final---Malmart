@@ -1,3 +1,15 @@
+title: Wife
+---
+Wife: There’s my handsome man, I’m so proud of you for gettin’ that promotion yesterday! What is that now, the 20th promotion you’ve gotten? I’ll never stop bein’ proud!
+    ->Thanks, sugar. How’s your work doin’
+    Wife: Oh, you know, the usual in the pencil sharpening sector. They never have any promotions available for us. I wish I had more options. 
+    Wife: Speaking of -  the medical department sent the bill for Kenny’s physical. 
+    Wife: It’s 12,000, but I think with a few more promotions, we’ll be able to pay it off! Now, let me straighten that all-new Malmart Polyester worker’s vest!
+    Wife: *looks at Malmart catalog*
+    Wife: You can get them for 20% off with code COMPLACENT20!
+    -> Sigh
+=== 
+
 title: FirstNPC
 ---
 Hello! I am the first NPC!
@@ -185,24 +197,11 @@ Understood?
 title: Legislature_Promotion
 ---
 Jerky...
-I'm here to let you know that a few other of your peers - had to be... Eradicated. 
-Meaning YOU get a promotion. If you can keep up the work, We'll have no choice but to make you General Manager. 
+This is your boss calling. Not the general manager, we're the higher ups.
+We're calling to let you know that your manager - and a few other of your peers - had to be... Eradicated. 
+We're offering you a promotion. If you can keep up the work, We'll have no choice but to make you General Manager. 
 Here, it's a stack of legislature. It's in your hands now. 
 Understood?
     -> ...
 That's right. Back to work now. 
-===
-title: Button_Promotion
----
-Jerky Jerky Jerky...
-You've been doing your job I see. 
-Congratulations, you've been promoted. Not many people can climb the ladder like you.
-You're so close to gratness Jerky. Can you taste it?
-Here's your button. Congratulations again.
-===
-title: Final_Promotion
----
-You made it! 
-Despite the circumstances, you fought to be our best employee!
-Congratulations, Mr. White. You have been promoted to General Manager!
 ===
