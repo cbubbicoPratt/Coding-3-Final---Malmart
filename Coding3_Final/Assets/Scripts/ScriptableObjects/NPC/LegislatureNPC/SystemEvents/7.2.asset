@@ -21,7 +21,7 @@ MonoBehaviour:
   groceryList: []
   legislatureStack:
   - legislaturePiece: {fileID: 11400000, guid: 93c5f2855a49bad41bd1eedf418adeb9, type: 2}
-    amount: 0
+    amount: 1
   phoneTarget: 0
   BombPressCount: 0
   OnComplete:

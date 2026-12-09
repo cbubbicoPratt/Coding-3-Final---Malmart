@@ -39,6 +39,7 @@ public class PhoneManager : MonoBehaviour
         references.PhoneButton.GetComponent<Button>().interactable = true;
         references.PhoneDialogue.StartDialogue(newNPC);
         events.OnNewNPC?.Invoke();
+        references.angerManager.NewNPC(newNPC);
     }
 
     public void ButtonClicked(PhoneTarget target)
@@ -48,6 +49,7 @@ public class PhoneManager : MonoBehaviour
             Debug.Log("yay!");
             references.PhoneButton.GetComponent<Button>().interactable = false;
             references.gameManager.NPCCompleted(NPCType.Phone);
+            references.angerManager.ResetAnger();
             events.OnCompletion?.Invoke();
         }
 

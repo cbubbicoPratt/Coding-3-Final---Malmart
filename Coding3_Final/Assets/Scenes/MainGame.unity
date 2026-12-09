@@ -3032,6 +3032,7 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 08b58fbc86d8f664bb2a7c7e894dff40, type: 2}
     - {fileID: 11400000, guid: b203d03a76d4f4947a2a806d2a42eb6b, type: 2}
     - {fileID: 11400000, guid: c23eb71d3b17bbd4181683f19e1ca211, type: 2}
+    - {fileID: 11400000, guid: fdd34610bde623c45a22baafcfc4dd23, type: 2}
     - {fileID: 11400000, guid: b203d03a76d4f4947a2a806d2a42eb6b, type: 2}
     - {fileID: 11400000, guid: c6913451c1e60c04a9f796f2e679a27d, type: 2}
     - {fileID: 11400000, guid: b1487252df4840541a56d65ca0a88211, type: 2}
@@ -3330,6 +3331,8 @@ GameObject:
   m_Component:
   - component: {fileID: 954487655}
   - component: {fileID: 954487656}
+  - component: {fileID: 954487658}
+  - component: {fileID: 954487657}
   m_Layer: 0
   m_Name: PhoneManager
   m_TagString: Untagged
@@ -3389,7 +3392,7 @@ MonoBehaviour:
         m_Calls: []
   references:
     gameManager: {fileID: 762937607}
-    angerManager: {fileID: 0}
+    angerManager: {fileID: 954487657}
     PhoneDialogue: {fileID: 1058006731}
     PhoneButton: {fileID: 1462375096}
     allButtons:
@@ -3398,6 +3401,70 @@ MonoBehaviour:
     - {fileID: 2077468712}
     - {fileID: 1505922520}
     - {fileID: 110593420}
+--- !u!114 &954487657
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 954487654}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8323e39b0da4f84b8979821e6b0eb2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnger
+  angerAmount: 0
+  currentNPC: {fileID: 0}
+  OnTurnAngry:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1462375104}
+        m_TargetAssemblyTypeName: AngerFX, Assembly-CSharp
+        m_MethodName: SetShaking
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnAngerUpdate:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1462375104}
+        m_TargetAssemblyTypeName: AngerFX, Assembly-CSharp
+        m_MethodName: SetAngerAmount
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  isAngry: 0
+--- !u!114 &954487658
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 954487654}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2ef71a3cf89bb445802d04582fe051c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Timer
+  onComplete:
+    m_PersistentCalls:
+      m_Calls: []
+  counting:
+    m_PersistentCalls:
+      m_Calls: []
+  TimerLength: 1
 --- !u!1 &994179844
 GameObject:
   m_ObjectHideFlags: 0
@@ -4941,6 +5008,7 @@ GameObject:
   - component: {fileID: 1462375101}
   - component: {fileID: 1462375103}
   - component: {fileID: 1462375102}
+  - component: {fileID: 1462375104}
   m_Layer: 5
   m_Name: Phone
   m_TagString: PhoneButton
@@ -4986,7 +5054,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
+  m_Transition: 0
   m_Colors:
     m_NormalColor: {r: 0.8113208, g: 0.8113208, b: 0.8113208, a: 1}
     m_HighlightedColor: {r: 1, g: 1, b: 1, a: 1}
@@ -5127,6 +5195,23 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1462375104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1462375096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4d99eed4fa7c8d4f82318b24c4ca340, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AngerFX
+  TaskImage: {fileID: 1462375099}
+  colorToTurn: {r: 1, g: 0, b: 0, a: 1}
+  shakingIntensity: 5
+  shakeSpeed: 5
+  defaultColor: {r: 1, g: 1, b: 1, a: 1}
 --- !u!1 &1504446814
 GameObject:
   m_ObjectHideFlags: 0
