@@ -2152,7 +2152,9 @@ MonoBehaviour:
     eventIndex: 0
     completed: 0
   bombGame:
-    BombTimeline: []
+    BombTimeline:
+    - {fileID: 11400000, guid: 4c9507971d5d76b45a0ebb0d0effad5a, type: 2}
+    - {fileID: 11400000, guid: 4c9507971d5d76b45a0ebb0d0effad5a, type: 2}
     bombManager: {fileID: 127664179}
     eventIndex: 0
     completed: 0
