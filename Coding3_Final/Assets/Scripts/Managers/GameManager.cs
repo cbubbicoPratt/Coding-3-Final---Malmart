@@ -87,7 +87,7 @@ public class GameManager : MonoBehaviour
         SendNPC(NPCType.Grocery);
         SendNPC(NPCType.Legislature);
         SendNPC(NPCType.Phone);
-        //SendNPC(NPCType.Bomb);
+        SendNPC(NPCType.Bomb);
     }
     public void NextNPC(NPCType nextType)
     {

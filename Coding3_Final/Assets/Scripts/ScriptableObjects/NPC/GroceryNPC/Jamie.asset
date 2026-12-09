@@ -17,7 +17,7 @@ MonoBehaviour:
   waitTime: 0
   npcType: 0
   NPCName: Jamie
-  NPCImage: {fileID: 0}
+  NPCImage: {fileID: 21300000, guid: f32aa6ad262fe5245825dae65e26b271, type: 3}
   groceryList:
   - groceryType: {fileID: 11400000, guid: 17141cc6872a09a4f95b33a06e944f84, type: 2}
     amount: 2

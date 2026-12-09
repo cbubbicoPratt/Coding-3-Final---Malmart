@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -18,7 +19,8 @@ public class BombManager : MonoBehaviour
     {
         public GameManager gameManager;
         public NPCAnger angerManager;
-        public DialogueManager dialogueManager;
+        
+        public TextMeshProUGUI pressCountText;
 
     }
     public References references;
@@ -26,9 +28,12 @@ public class BombManager : MonoBehaviour
     public int targetPresses;
     private int pressCount;
 
+    
+
     public void NewNPC(InGameEvent newNPC)
     {
         ResetMinigame();
+        references.pressCountText.text = targetPresses.ToString();
         references.angerManager.NewNPC(newNPC);
         targetPresses = newNPC.BombPressCount;
         events.OnNewNPC?.Invoke();
@@ -39,12 +44,12 @@ public class BombManager : MonoBehaviour
     public void ResetMinigame()
     {
         references.angerManager.ResetAnger();
-        //references.dialogueManager.dialogueRunner.Stop();
         pressCount = 0;
     }
     public void PressButton()
     {
         pressCount++;
+        references.pressCountText.text = (targetPresses - pressCount).ToString();
         if(pressCount >= targetPresses)
         {
             CompleteNPC();
@@ -53,6 +58,7 @@ public class BombManager : MonoBehaviour
     public void CompleteNPC()
     {
         Debug.Log("Won NPC!");
+        references.pressCountText.text = "";
         events.OnCompletion?.Invoke();
         ResetMinigame();
         references.gameManager.NPCCompleted(NPCType.Bomb);

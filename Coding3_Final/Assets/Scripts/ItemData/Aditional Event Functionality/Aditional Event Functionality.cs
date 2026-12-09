@@ -52,4 +52,17 @@ public class AditionalEventFunctionality : MonoBehaviour
         bombButton.GetComponent<Button>().interactable = true;
         bombButton.GetComponent<Image>().enabled = true;
     }
+
+    public void PlaySound(AudioClip clip)
+    {
+        GameObject audioSourceObject = new GameObject("AudioSource");
+        AudioSource audioSource = audioSourceObject.AddComponent<AudioSource>();
+        audioSource.clip = clip;
+        audioSource.Play();
+    }
+
+    public void StartScreenShake(float intensity)
+    {
+        // Implementation for screen shake effect
+    }
 }

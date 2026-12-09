@@ -17,7 +17,7 @@ MonoBehaviour:
   waitTime: 0
   npcType: 0
   NPCName: Randy
-  NPCImage: {fileID: 0}
+  NPCImage: {fileID: 21300000, guid: 47af095a5d207174a9446a2f4efd16f6, type: 3}
   groceryList:
   - groceryType: {fileID: 11400000, guid: c96c45ff7888da642aa64390534c7a25, type: 2}
     amount: 1
@@ -31,6 +31,6 @@ MonoBehaviour:
   OnComplete:
     m_PersistentCalls:
       m_Calls: []
-  NPCFirstNodeName: Randy
+  NPCFirstNodeName: Frustrated_Customer5
   timeTillAngry: 20
   angryDamagePerSecond: 0.2
