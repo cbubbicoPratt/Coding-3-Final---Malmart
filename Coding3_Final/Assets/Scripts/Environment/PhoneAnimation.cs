@@ -6,13 +6,13 @@ public class PhoneAnimation : MonoBehaviour
 
     public void StartRinging()
     {
-        phoneAnimator.SetBool("IsRInging", true);
+        phoneAnimator.SetBool("IsRinging", true);
     }
 
 
     public void StopRinging()
     {
-        phoneAnimator.SetBool("IsRInging", false);
+        phoneAnimator.SetBool("IsRinging", false);
             
             
             
