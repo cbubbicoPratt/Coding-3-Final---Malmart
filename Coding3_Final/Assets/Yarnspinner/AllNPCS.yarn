@@ -145,7 +145,7 @@ Belinda: PLEASE SEND HELP! THEY'RE BURNIN" EVERYTHING AROUND ME! ITS THE SECURIT
 ===
 title: noise
 ---
-Caller: Can I file a noise complaint, please? I live on aisle 690, and our next-door neighbors are causing a racket.
+Caller: Can I file a noise complaint, please? I live on aisle 6, and our next-door neighbors are causing a racket.
 ===
 
 title: Belinda
@@ -204,4 +204,10 @@ Here, it's a stack of legislature. It's in your hands now.
 Understood?
     -> ...
 That's right. Back to work now. 
+===
+title: Final_Promotion
+---
+You made it! 
+Despite the circumstances, you fought to be our best employee!
+Congratulations, Mr. White. You have been promoted to General Manager!
 ===

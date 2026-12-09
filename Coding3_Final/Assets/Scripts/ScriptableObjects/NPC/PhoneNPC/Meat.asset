@@ -20,7 +20,7 @@ MonoBehaviour:
   NPCImage: {fileID: 0}
   groceryList: []
   legislatureStack: []
-  phoneTarget: 5
+  phoneTarget: 0
   BombPressCount: 0
   OnComplete:
     m_PersistentCalls:
