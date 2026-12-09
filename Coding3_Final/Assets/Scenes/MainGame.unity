@@ -489,6 +489,81 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 110593420}
   m_CullTransparentMesh: 1
+--- !u!1 &115427063
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 115427064}
+  - component: {fileID: 115427066}
+  - component: {fileID: 115427065}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &115427064
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 115427063}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2051950924}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &115427065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 115427063}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &115427066
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 115427063}
+  m_CullTransparentMesh: 1
 --- !u!1 &127664177
 GameObject:
   m_ObjectHideFlags: 0
@@ -1478,6 +1553,7 @@ GameObject:
   - component: {fileID: 357635198}
   - component: {fileID: 357635199}
   - component: {fileID: 357635197}
+  - component: {fileID: 357635200}
   m_Layer: 5
   m_Name: Scanner
   m_TagString: Scanner
@@ -1524,7 +1600,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: ee05d407ca4d152498cd79226c5d6f16, type: 3}
+  m_Sprite: {fileID: 612993910, guid: 94ba741c72fba2b48a5d732a92fdebb7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1576,7 +1652,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -7.42955, y: -7.3674927}
+  m_Offset: {x: -7.4295654, y: -415.66934}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1586,7 +1662,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 818.926, y: 710.76184}
+  m_Size: {x: 818.926, y: 495.57733}
   m_EdgeRadius: 0
 --- !u!114 &357635198
 MonoBehaviour:
@@ -1603,16 +1679,16 @@ MonoBehaviour:
   onScan:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 357635199}
-        m_TargetAssemblyTypeName: ScannerFlash, Assembly-CSharp
-        m_MethodName: Flash
-        m_Mode: 1
+      - m_Target: {fileID: 357635200}
+        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
+        m_MethodName: SetTrigger
+        m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: scan
           m_BoolArgument: 0
         m_CallState: 2
   scannedItems: []
@@ -1631,6 +1707,28 @@ MonoBehaviour:
   imageToFlash: {fileID: 357635195}
   colorToFlashTo: {r: 0.33629137, g: 0.81886786, b: 0.25184044, a: 1}
   flashTime: 0.1
+--- !u!95 &357635200
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 357635193}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: eda816bc7de07d6498f73679cd3faf32, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &378174695
 GameObject:
   m_ObjectHideFlags: 0
@@ -4916,6 +5014,8 @@ GameObject:
   - component: {fileID: 1462375099}
   - component: {fileID: 1462375098}
   - component: {fileID: 1462375101}
+  - component: {fileID: 1462375103}
+  - component: {fileID: 1462375102}
   m_Layer: 5
   m_Name: Phone
   m_TagString: PhoneButton
@@ -5055,6 +5155,41 @@ MonoBehaviour:
   panelOnScreen:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1462375102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1462375096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d39bc76fadf02e1468fbfab2828cff8a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhoneAnimation
+  phoneAnimator: {fileID: 1462375103}
+--- !u!95 &1462375103
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1462375096}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: d1174d4fcf00c6046a0956691323d5ed, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1504446814
 GameObject:
   m_ObjectHideFlags: 0
@@ -5068,6 +5203,7 @@ GameObject:
   - component: {fileID: 1504446816}
   - component: {fileID: 1504446819}
   - component: {fileID: 1504446818}
+  - component: {fileID: 1504446820}
   m_Layer: 5
   m_Name: Bag
   m_TagString: Untagged
@@ -5084,14 +5220,14 @@ RectTransform:
   m_GameObject: {fileID: 1504446814}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -183.00061}
-  m_LocalScale: {x: 1.6139445, y: 1.6139445, z: 1.6139445}
+  m_LocalScale: {x: 2.4983861, y: 2.3490827, z: 2.4983861}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 551958696}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1370, y: -256}
+  m_AnchoredPosition: {x: 1366.4, y: -256.29}
   m_SizeDelta: {x: 327.0806, y: 492.6567}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1504446816
@@ -5114,7 +5250,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: e0a93eccf4b3f624697676a9379f6631, type: 3}
+  m_Sprite: {fileID: -410064457, guid: 05a3898cc516662468850df1861af1d6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5150,7 +5286,19 @@ MonoBehaviour:
         m_Calls: []
     OnGroceryBagged:
       m_PersistentCalls:
-        m_Calls: []
+        m_Calls:
+        - m_Target: {fileID: 1504446820}
+          m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
+          m_MethodName: SetTrigger
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: Insert
+            m_BoolArgument: 0
+          m_CallState: 2
   references:
     groceryManager: {fileID: 409552583}
     scanner: {fileID: 357635198}
@@ -5202,6 +5350,28 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 346.2818, y: 500.0066}
   m_EdgeRadius: 0
+--- !u!95 &1504446820
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1504446814}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 38123ab33db9d284bb3444a7cedcbfce, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1505922520
 GameObject:
   m_ObjectHideFlags: 0
@@ -5649,7 +5819,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: ae4268c22dc49114c85df4b442bfb6d5, type: 3}
+  m_Sprite: {fileID: 21300000, guid: b948827a8b9afa549a7dbc3b102188fa, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -6236,6 +6406,7 @@ RectTransform:
   - {fileID: 1444518748}
   - {fileID: 2036554437}
   - {fileID: 1581070646}
+  - {fileID: 115427064}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
