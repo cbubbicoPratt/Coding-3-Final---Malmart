@@ -10,13 +10,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
-  m_Name: 4.2
+  m_Name: L 3
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
   eventType: 0
   CompletionKeys: []
   waitTime: 0
   npcType: 3
-  NPCName: Animal
+  NPCName: L3
   NPCImage: {fileID: 0}
   groceryList: []
   legislatureStack:
@@ -32,5 +32,5 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   NPCFirstNodeName: 
-  timeTillAngry: 50
-  angryDamagePerSecond: 50
+  timeTillAngry: 10
+  angryDamagePerSecond: 0.2

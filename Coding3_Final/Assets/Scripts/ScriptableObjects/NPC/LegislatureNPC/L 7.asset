@@ -10,29 +10,21 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
-  m_Name: 8.2
+  m_Name: L 7
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
   eventType: 0
   CompletionKeys: []
   waitTime: 0
   npcType: 3
-  NPCName: Weather
+  NPCName: L7
   NPCImage: {fileID: 0}
   groceryList: []
   legislatureStack:
-<<<<<<< HEAD
-  - legislaturePiece: {fileID: 11400000, guid: e9a597c6589dbdb4cb785f5d7104c06f, type: 2}
-    amount: 1
-  - legislaturePiece: {fileID: 11400000, guid: c9db0cc8a22dc184a9e13f18dfd4a8e6, type: 2}
-    amount: 1
   - legislaturePiece: {fileID: 11400000, guid: b0180cb5ccae98a4ba35872d9246aebe, type: 2}
     amount: 1
-  - legislaturePiece: {fileID: 11400000, guid: 58faa5b4523893b45989716a37dc53e2, type: 2}
-    amount: 1
-  - legislaturePiece: {fileID: 11400000, guid: 47a1fec48de96b244a06f586f0429eb9, type: 2}
-=======
-  - legislaturePiece: {fileID: 11400000, guid: 66089c000c9146548bbde0926f06c1fa, type: 2}
->>>>>>> 90d1bfd309e581f6f77db65e79bec18db93815b0
+  - legislaturePiece: {fileID: 11400000, guid: 9283b2db604301349872325d957180b5, type: 2}
+    amount: 2
+  - legislaturePiece: {fileID: 11400000, guid: f0ac52aaf3a6462498d50c07f650eba7, type: 2}
     amount: 1
   phoneTarget: 0
   BombPressCount: 0
@@ -40,5 +32,5 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   NPCFirstNodeName: 
-  timeTillAngry: 0
-  angryDamagePerSecond: 0
+  timeTillAngry: 10
+  angryDamagePerSecond: 0.2
