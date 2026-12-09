@@ -548,7 +548,7 @@ MonoBehaviour:
   references:
     gameManager: {fileID: 762937607}
     angerManager: {fileID: 127664180}
-    pressCountText: {fileID: 0}
+    pressCountText: {fileID: 1993000989}
   targetPresses: 0
 --- !u!114 &127664180
 MonoBehaviour:
@@ -3096,13 +3096,13 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 2653a15887cdd1449976ed2e5f7a2341, type: 2}
     - {fileID: 11400000, guid: 1863065e47d2d274b9d2876fb16b3d9e, type: 2}
     - {fileID: 11400000, guid: 800651db59fe63c40b33998249034f7a, type: 2}
+    - {fileID: 11400000, guid: 0a3563f68b1b3f94d93801a51a124d67, type: 2}
     - {fileID: 11400000, guid: 1e4ec50d8b6043841ba2f118bef1f4e0, type: 2}
     - {fileID: 11400000, guid: 173e21a8caa97ca488b2d00f01dcb5fc, type: 2}
     - {fileID: 11400000, guid: 513cd3654ce616b4c93bed7732e3bc6c, type: 2}
     - {fileID: 11400000, guid: 173e21a8caa97ca488b2d00f01dcb5fc, type: 2}
     - {fileID: 11400000, guid: 1eaa900234f940948ae0d5e0adcd534b, type: 2}
     - {fileID: 11400000, guid: 173e21a8caa97ca488b2d00f01dcb5fc, type: 2}
-    - {fileID: 11400000, guid: 0a3563f68b1b3f94d93801a51a124d67, type: 2}
     - {fileID: 11400000, guid: 472716807e7768041a495a0c8acddf4c, type: 2}
     - {fileID: 11400000, guid: 800651db59fe63c40b33998249034f7a, type: 2}
     - {fileID: 11400000, guid: cbcbc70e244d264408fc21ba0ea2805c, type: 2}
@@ -3116,17 +3116,20 @@ MonoBehaviour:
   legislatureGame:
     LegislatureTimeline:
     - {fileID: 11400000, guid: 4133e019810ba234e86a6d7673183f17, type: 2}
-    - {fileID: 11400000, guid: 078d7a0c1ad381348b76c33efde479db, type: 2}
+    - {fileID: 11400000, guid: eb87e46b99cc3e34dbb7e613fba85fec, type: 2}
     - {fileID: 11400000, guid: e799c7d31ba245f4e8547684a2850b0f, type: 2}
-    - {fileID: 11400000, guid: a320b010d112e33468a0f18d27888580, type: 2}
+    - {fileID: 11400000, guid: 69b9e52eaa3fa5b458e991aec307471e, type: 2}
     - {fileID: 11400000, guid: 1abe119d55e75a34faeca9819c25fa6b, type: 2}
-    - {fileID: 11400000, guid: 5d9de00ff74f99743a217e71ebe42ec2, type: 2}
+    - {fileID: 11400000, guid: 8da9193cc4654ba48a7e5c27fcd24d20, type: 2}
     - {fileID: 11400000, guid: 1abe119d55e75a34faeca9819c25fa6b, type: 2}
-    - {fileID: 11400000, guid: 311b41cad3236b047b3d970a75ca4a0a, type: 2}
+    - {fileID: 11400000, guid: 52e34ab1023f64841be55d36cb27038e, type: 2}
     - {fileID: 11400000, guid: 1abe119d55e75a34faeca9819c25fa6b, type: 2}
-    - {fileID: 11400000, guid: 39e02dbf683751a469d66aa46019238e, type: 2}
+    - {fileID: 11400000, guid: 23793abb03ad449479bbc3b9b76365f4, type: 2}
     - {fileID: 11400000, guid: e799c7d31ba245f4e8547684a2850b0f, type: 2}
-    - {fileID: 11400000, guid: f6bd78bc76f442940b307948118f947e, type: 2}
+    - {fileID: 11400000, guid: e6a8e6a070b7203428b9ea7a96e70283, type: 2}
+    - {fileID: 11400000, guid: 1abe119d55e75a34faeca9819c25fa6b, type: 2}
+    - {fileID: 11400000, guid: 1abe119d55e75a34faeca9819c25fa6b, type: 2}
+    - {fileID: 11400000, guid: 6170ea2892f7b1643be688a3809282db, type: 2}
     legislatureManager: {fileID: 14643282}
     eventIndex: 0
     completed: 0
@@ -6619,7 +6622,7 @@ GameObject:
   - component: {fileID: 1993000990}
   - component: {fileID: 1993000989}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: PressCountText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
