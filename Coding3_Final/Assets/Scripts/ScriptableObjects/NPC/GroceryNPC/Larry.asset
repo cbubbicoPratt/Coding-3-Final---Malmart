@@ -16,15 +16,23 @@ MonoBehaviour:
   CompletionKeys: []
   waitTime: 0
   npcType: 0
-  NPCName: 
+  NPCName: Larry
   NPCImage: {fileID: 0}
-  groceryList: []
+  groceryList:
+  - groceryType: {fileID: 11400000, guid: 50ae48038c613964e80f6d9637a8513c, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 18279f94bbc7f6c488d7a121e194be42, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: c9094ae5b9502074f8c1da1c953ed91c, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 50ae48038c613964e80f6d9637a8513c, type: 2}
+    amount: 1
   legislatureStack: []
   phoneTarget: 0
   BombPressCount: 0
   OnComplete:
     m_PersistentCalls:
       m_Calls: []
-  NPCFirstNodeName: 
-  timeTillAngry: 0
-  angryDamagePerSecond: 0
+  NPCFirstNodeName: Larry
+  timeTillAngry: 20
+  angryDamagePerSecond: 0.2
