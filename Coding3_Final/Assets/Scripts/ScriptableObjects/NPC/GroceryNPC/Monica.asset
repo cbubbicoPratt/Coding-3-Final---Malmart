@@ -17,7 +17,7 @@ MonoBehaviour:
   waitTime: 0
   npcType: 0
   NPCName: Monica
-  NPCImage: {fileID: 21300000, guid: ded02a55acdeb594faec345d6ec254ea, type: 3}
+  NPCImage: {fileID: 21300000, guid: 4b088bc3c2577524798b5a64968c7bd9, type: 3}
   groceryList:
   - groceryType: {fileID: 11400000, guid: f88483cdaa9a1ab45bd2f613232833df, type: 2}
     amount: 5
