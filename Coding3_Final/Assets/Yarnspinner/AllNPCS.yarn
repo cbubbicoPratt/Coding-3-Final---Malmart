@@ -156,11 +156,18 @@ Understood?
 title: Legislature_Promotion
 ---
 Jerky...
-This is your boss calling. Not the general manager, we're the higher ups.
-We're calling to let you know that your manager - and a few other of your peers - had to be... Eradicated. 
-We're offering you a promotion. If you can keep up the work, We'll have no choice but to make you General Manager. 
+I'm here to let you know that a few other of your peers - had to be... Eradicated. 
+Meaning YOU get a promotion. If you can keep up the work, We'll have no choice but to make you General Manager. 
 Here, it's a stack of legislature. It's in your hands now. 
 Understood?
     -> ...
 That's right. Back to work now. 
+===
+title: Button_Promotion
+---
+Jerky Jerky Jerky...
+You've been doing your job I see. 
+Congratulations, you've been promoted. Not many people can climb the ladder like you.
+You're so close to gratness Jerky. Can you taste it?
+Here's your button. Congratulations again.
 ===
