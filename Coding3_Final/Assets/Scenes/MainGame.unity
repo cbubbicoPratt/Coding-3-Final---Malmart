@@ -1202,8 +1202,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 0}
-  m_sharedMaterial: {fileID: 0}
+  m_fontAsset: {fileID: 11400000, guid: 9240cf9ebe83cbf42bb22ee54b38753b, type: 2}
+  m_sharedMaterial: {fileID: 2638196655828923476, guid: 9240cf9ebe83cbf42bb22ee54b38753b, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1708,8 +1708,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Wage:'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 0}
-  m_sharedMaterial: {fileID: 0}
+  m_fontAsset: {fileID: 11400000, guid: 9240cf9ebe83cbf42bb22ee54b38753b, type: 2}
+  m_sharedMaterial: {fileID: 2638196655828923476, guid: 9240cf9ebe83cbf42bb22ee54b38753b, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2152,7 +2152,9 @@ MonoBehaviour:
     eventIndex: 0
     completed: 0
   bombGame:
-    BombTimeline: []
+    BombTimeline:
+    - {fileID: 11400000, guid: 4c9507971d5d76b45a0ebb0d0effad5a, type: 2}
+    - {fileID: 11400000, guid: 4c9507971d5d76b45a0ebb0d0effad5a, type: 2}
     bombManager: {fileID: 127664179}
     eventIndex: 0
     completed: 0
@@ -5658,10 +5660,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: 
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 0}
-  m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9240cf9ebe83cbf42bb22ee54b38753b, type: 2}
+  m_sharedMaterial: {fileID: 2638196655828923476, guid: 9240cf9ebe83cbf42bb22ee54b38753b, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5685,12 +5687,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 32.05
+  m_fontSize: 20
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
   m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_fontSizeMax: 20
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512

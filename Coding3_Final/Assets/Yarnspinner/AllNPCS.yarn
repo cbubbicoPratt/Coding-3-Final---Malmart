@@ -96,6 +96,13 @@ Come rebel with us! we can escape this place!
     If this fails... I blame you.
 ===
 
+title: Frustrated_Customer5
+---
+Randy: Do you think you could help me find my daughter? I'm worried she's been hurt, or worse.
+    -> I'm at work
+    Randy: I hope Malmart takes you in its downfall. 
+===
+
 title: cat
 ---
 Caller: Uhh… Hello? Hey, my cat got stuck on the top of the shelf in aisle 321. Can you send some help, please?
