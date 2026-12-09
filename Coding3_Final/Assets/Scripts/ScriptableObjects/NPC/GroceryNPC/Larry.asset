@@ -17,7 +17,7 @@ MonoBehaviour:
   waitTime: 0
   npcType: 0
   NPCName: Larry
-  NPCImage: {fileID: 0}
+  NPCImage: {fileID: 21300000, guid: defc4239a40ddb74abf051a2dcb66f80, type: 3}
   groceryList:
   - groceryType: {fileID: 11400000, guid: 50ae48038c613964e80f6d9637a8513c, type: 2}
     amount: 1
