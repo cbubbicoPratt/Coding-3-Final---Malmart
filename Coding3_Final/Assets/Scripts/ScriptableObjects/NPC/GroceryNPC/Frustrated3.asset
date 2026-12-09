@@ -17,8 +17,14 @@ MonoBehaviour:
   waitTime: 0
   npcType: 0
   NPCName: Fernando
-  NPCImage: {fileID: 0}
-  groceryList: []
+  NPCImage: {fileID: 21300000, guid: 06e5500341a24554095d82c56bd0970c, type: 3}
+  groceryList:
+  - groceryType: {fileID: 11400000, guid: c9094ae5b9502074f8c1da1c953ed91c, type: 2}
+    amount: 2
+  - groceryType: {fileID: 11400000, guid: 49f18925d7fec194fa7b0355af45d078, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 05bfce505231d7f4ead162c740875a3c, type: 2}
+    amount: 1
   legislatureStack: []
   phoneTarget: 0
   BombPressCount: 0

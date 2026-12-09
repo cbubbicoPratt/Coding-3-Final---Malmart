@@ -20,7 +20,13 @@ MonoBehaviour:
   NPCImage: {fileID: 21300000, guid: ded02a55acdeb594faec345d6ec254ea, type: 3}
   groceryList:
   - groceryType: {fileID: 11400000, guid: d607584dfaff74c418e4b044d1b02f7e, type: 2}
-    amount: 5
+    amount: 2
+  - groceryType: {fileID: 11400000, guid: 4f86d0a745e37df40a1b83a07914c633, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: f88483cdaa9a1ab45bd2f613232833df, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 2a0c79a5facc7ae448767b5599023301, type: 2}
+    amount: 1
   legislatureStack: []
   phoneTarget: 0
   BombPressCount: 0

@@ -17,8 +17,14 @@ MonoBehaviour:
   waitTime: 0
   npcType: 0
   NPCName: Angry Joe
-  NPCImage: {fileID: 0}
-  groceryList: []
+  NPCImage: {fileID: 21300000, guid: 02b57701cafe6b54bb0a520665fb01f6, type: 3}
+  groceryList:
+  - groceryType: {fileID: 11400000, guid: b1d808267946aa04c87159298272daf9, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: a33e397b2ec5c2a40bc440268b42e387, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 80af4a79f04ed65498f1e114e39f3a9f, type: 2}
+    amount: 1
   legislatureStack: []
   phoneTarget: 0
   BombPressCount: 0

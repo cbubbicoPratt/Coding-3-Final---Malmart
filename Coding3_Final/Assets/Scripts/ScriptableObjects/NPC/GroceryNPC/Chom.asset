@@ -19,10 +19,14 @@ MonoBehaviour:
   NPCName: Chom
   NPCImage: {fileID: 21300000, guid: 1d66b71d0351f2a4283bcb42637a5565, type: 3}
   groceryList:
-  - groceryType: {fileID: 11400000, guid: 9d57801025bb9c54092287fc8d17cf00, type: 2}
+  - groceryType: {fileID: 11400000, guid: 50ae48038c613964e80f6d9637a8513c, type: 2}
     amount: 2
-  - groceryType: {fileID: 11400000, guid: d607584dfaff74c418e4b044d1b02f7e, type: 2}
-    amount: -75
+  - groceryType: {fileID: 11400000, guid: 3e2e4e15b6e877c4f901af0765144327, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 4513b24150b500c4b83190114af6f8d7, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 4f86d0a745e37df40a1b83a07914c633, type: 2}
+    amount: 1
   legislatureStack: []
   phoneTarget: 0
   BombPressCount: 0

@@ -17,8 +17,16 @@ MonoBehaviour:
   waitTime: 0
   npcType: 0
   NPCName: ' Amy'
-  NPCImage: {fileID: 0}
-  groceryList: []
+  NPCImage: {fileID: 21300000, guid: efe6c3695fa917e49916e7c33e81d07c, type: 3}
+  groceryList:
+  - groceryType: {fileID: 11400000, guid: 18279f94bbc7f6c488d7a121e194be42, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 73cf9daed56c9364fb4191c90f45adf6, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 823bac8f58f7d9646880a36f8a8efbd3, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: d607584dfaff74c418e4b044d1b02f7e, type: 2}
+    amount: 1
   legislatureStack: []
   phoneTarget: 0
   BombPressCount: 0
