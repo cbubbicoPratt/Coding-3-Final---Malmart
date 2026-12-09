@@ -20,7 +20,11 @@ MonoBehaviour:
   NPCImage: {fileID: 0}
   groceryList: []
   legislatureStack:
-  - legislaturePiece: {fileID: 11400000, guid: 9283b2db604301349872325d957180b5, type: 2}
+  - legislaturePiece: {fileID: 11400000, guid: bc1bcf8f74437cd48aa0955081cd18d3, type: 2}
+    amount: 1
+  - legislaturePiece: {fileID: 11400000, guid: f0ac52aaf3a6462498d50c07f650eba7, type: 2}
+    amount: 1
+  - legislaturePiece: {fileID: 11400000, guid: 93c5f2855a49bad41bd1eedf418adeb9, type: 2}
     amount: 1
   phoneTarget: 0
   BombPressCount: 0

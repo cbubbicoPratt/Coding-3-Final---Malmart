@@ -22,6 +22,8 @@ MonoBehaviour:
   legislatureStack:
   - legislaturePiece: {fileID: 11400000, guid: 36255567714ba9e44be8d278b5331d78, type: 2}
     amount: 1
+  - legislaturePiece: {fileID: 11400000, guid: 58faa5b4523893b45989716a37dc53e2, type: 2}
+    amount: 1
   phoneTarget: 0
   BombPressCount: 0
   OnComplete:
