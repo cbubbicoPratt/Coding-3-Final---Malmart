@@ -16,7 +16,7 @@ MonoBehaviour:
   CompletionKeys:
   - {fileID: 11400000, guid: 595bce613e6dc6e4eb403bffce1b4beb, type: 2}
   - {fileID: 11400000, guid: 358792217cfb03145bef3ffe6b804dbe, type: 2}
-  - {fileID: 0}
+  - {fileID: 11400000, guid: 370aa880fcd996f47805bfcbfaaeb0ee, type: 2}
   waitTime: 0
   npcType: 4
   NPCName: 
