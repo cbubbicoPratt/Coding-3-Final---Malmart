@@ -10,23 +10,25 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
-  m_Name: 8.2
+  m_Name: Jamie
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
   eventType: 0
   CompletionKeys: []
   waitTime: 0
-  npcType: 3
-  NPCName: Weather
+  npcType: 0
+  NPCName: Jamie
   NPCImage: {fileID: 0}
-  groceryList: []
-  legislatureStack:
-  - legislaturePiece: {fileID: 11400000, guid: 66089c000c9146548bbde0926f06c1fa, type: 2}
-    amount: 0
+  groceryList:
+  - groceryType: {fileID: 11400000, guid: 17141cc6872a09a4f95b33a06e944f84, type: 2}
+    amount: 2
+  - groceryType: {fileID: 11400000, guid: 2a0c79a5facc7ae448767b5599023301, type: 2}
+    amount: 2
+  legislatureStack: []
   phoneTarget: 0
   BombPressCount: 0
   OnComplete:
     m_PersistentCalls:
       m_Calls: []
-  NPCFirstNodeName: 
-  timeTillAngry: 0
-  angryDamagePerSecond: 0
+  NPCFirstNodeName: Jamie
+  timeTillAngry: 20
+  angryDamagePerSecond: 0.2

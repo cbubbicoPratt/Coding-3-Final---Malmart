@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
+  m_Name: Germina
+  m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
+  eventType: 0
+  CompletionKeys: []
+  waitTime: 0
+  npcType: 0
+  NPCName: Germina
+  NPCImage: {fileID: 0}
+  groceryList:
+  - groceryType: {fileID: 11400000, guid: 49f18925d7fec194fa7b0355af45d078, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 4f86d0a745e37df40a1b83a07914c633, type: 2}
+    amount: 3
+  legislatureStack: []
+  phoneTarget: 0
+  BombPressCount: 0
+  OnComplete:
+    m_PersistentCalls:
+      m_Calls: []
+  NPCFirstNodeName: Germina
+  timeTillAngry: 20
+  angryDamagePerSecond: 0.2

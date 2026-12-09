@@ -10,23 +10,27 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
-  m_Name: 2.2
+  m_Name: Frustrated5
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
   eventType: 0
   CompletionKeys: []
   waitTime: 0
-  npcType: 3
-  NPCName: Animals
+  npcType: 0
+  NPCName: Randy
   NPCImage: {fileID: 0}
-  groceryList: []
-  legislatureStack:
-  - legislaturePiece: {fileID: 11400000, guid: 36255567714ba9e44be8d278b5331d78, type: 2}
+  groceryList:
+  - groceryType: {fileID: 11400000, guid: c96c45ff7888da642aa64390534c7a25, type: 2}
     amount: 1
+  - groceryType: {fileID: 11400000, guid: 130eaacc351226045aa6dda2e8c77144, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 1db1daf2a750d0246b747c11de91996a, type: 2}
+    amount: 1
+  legislatureStack: []
   phoneTarget: 0
   BombPressCount: 0
   OnComplete:
     m_PersistentCalls:
       m_Calls: []
-  NPCFirstNodeName: 
-  timeTillAngry: 50
-  angryDamagePerSecond: 50
+  NPCFirstNodeName: Randy
+  timeTillAngry: 20
+  angryDamagePerSecond: 0.2

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
+  m_Name: Larry
+  m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
+  eventType: 0
+  CompletionKeys: []
+  waitTime: 0
+  npcType: 0
+  NPCName: Larry
+  NPCImage: {fileID: 0}
+  groceryList:
+  - groceryType: {fileID: 11400000, guid: 50ae48038c613964e80f6d9637a8513c, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 18279f94bbc7f6c488d7a121e194be42, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: c9094ae5b9502074f8c1da1c953ed91c, type: 2}
+    amount: 1
+  - groceryType: {fileID: 11400000, guid: 50ae48038c613964e80f6d9637a8513c, type: 2}
+    amount: 1
+  legislatureStack: []
+  phoneTarget: 0
+  BombPressCount: 0
+  OnComplete:
+    m_PersistentCalls:
+      m_Calls: []
+  NPCFirstNodeName: Larry
+  timeTillAngry: 20
+  angryDamagePerSecond: 0.2

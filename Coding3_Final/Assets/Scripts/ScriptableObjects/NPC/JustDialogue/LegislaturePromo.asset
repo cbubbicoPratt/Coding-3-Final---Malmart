@@ -17,7 +17,7 @@ MonoBehaviour:
   waitTime: 0
   npcType: 0
   NPCName: Big Boss
-  NPCImage: {fileID: 0}
+  NPCImage: {fileID: 21300000, guid: f73770d621fa46b4ab1af70e68e5f1b6, type: 3}
   groceryList: []
   legislatureStack: []
   phoneTarget: 0

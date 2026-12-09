@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8a11345c7ff03945819006afa51f5a0, type: 3}
   m_Name: 2
   m_EditorClassIdentifier: Assembly-CSharp::LegislaturePiece
-  name: Legislature 2
+  PieceName: 2
   image: {fileID: 21300000, guid: d46cb838906afd34aa79aa807c659219, type: 3}

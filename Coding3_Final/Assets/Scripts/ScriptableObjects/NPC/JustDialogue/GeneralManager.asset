@@ -13,13 +13,11 @@ MonoBehaviour:
   m_Name: GeneralManager
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
   eventType: 0
-  ToComplete:
-    m_PersistentCalls:
-      m_Calls: []
+  CompletionKeys: []
   waitTime: 0
   npcType: 0
   NPCName: General Manager
-  NPCImage: {fileID: 21300000, guid: 1d66b71d0351f2a4283bcb42637a5565, type: 3}
+  NPCImage: {fileID: 21300000, guid: a5744e4c045a01c4e94a30191fce7c1e, type: 3}
   groceryList: []
   legislatureStack: []
   phoneTarget: 0

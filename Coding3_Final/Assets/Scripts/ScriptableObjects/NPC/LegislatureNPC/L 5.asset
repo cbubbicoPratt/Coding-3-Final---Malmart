@@ -10,17 +10,21 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
-  m_Name: 4.2
+  m_Name: L 5
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
   eventType: 0
   CompletionKeys: []
   waitTime: 0
   npcType: 3
-  NPCName: Animal
+  NPCName: L5
   NPCImage: {fileID: 0}
   groceryList: []
   legislatureStack:
-  - legislaturePiece: {fileID: 11400000, guid: 9283b2db604301349872325d957180b5, type: 2}
+  - legislaturePiece: {fileID: 11400000, guid: 79188af8344339649ac99a05a9db7816, type: 2}
+    amount: 1
+  - legislaturePiece: {fileID: 11400000, guid: 6303882c769424249852fac46a49342a, type: 2}
+    amount: 1
+  - legislaturePiece: {fileID: 11400000, guid: e9a597c6589dbdb4cb785f5d7104c06f, type: 2}
     amount: 1
   phoneTarget: 0
   BombPressCount: 0
@@ -28,5 +32,5 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   NPCFirstNodeName: 
-  timeTillAngry: 50
-  angryDamagePerSecond: 50
+  timeTillAngry: 10
+  angryDamagePerSecond: 0.2
